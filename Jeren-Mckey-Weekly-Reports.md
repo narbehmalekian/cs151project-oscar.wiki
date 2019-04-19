@@ -10,10 +10,10 @@ Total hours on project: 6
 
 Week 2
 ======
-4/18/19 1pm - 7pm: Fixed the abstract class implementations of the edge and node "interfaces". These classes will provide some helpful implementations for the other team to use. Also added shapes and other methods to the utility classes file. More classes will be added to this file as necessary.
+4/18/19 1pm - 10pm: Fixed the abstract class implementations of the edge and node "interfaces". These classes will provide some helpful implementations for the other team to use. Also added shapes and other methods to the utility classes file and created a graph class to handle nodes and edges. More classes will be added to the utility file as necessary.
 
 Comments: Will be moving on to html/SVG implementations very soon hopefully
 
-Total hours this week: 6
+Total hours this week: 9
 
-Total hours on project: 12
+Total hours on project: 15
