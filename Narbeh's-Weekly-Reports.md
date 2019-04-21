@@ -5,4 +5,6 @@ Assigned tasks to team members
 ### Total: 4 hours
 # Week 2:
 ### Saturday • 4/20/2019 • 16:00-19:00
-Finished SequenceDiagramGraph
+stuff
+### Sunday • 4/21/2019 • 12:30-15:30
+finished ObjectReferenceEdge
