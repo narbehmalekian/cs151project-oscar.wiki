@@ -5,8 +5,8 @@ This is where team Oscar will keep tabs on who does what for the entirety of thi
 
 Jeren Mckey : [Reports found here](https://github.com/narbehmalekian/cs151project-oscar/wiki/Jeren-Mckey-Weekly-Reports)
 
-Narbeh:
+Narbeh: [Reports found here](https://github.com/narbehmalekian/cs151project-oscar/wiki/Narbeh's-Weekly-Reports)
 
-Earl:
+Earl: [Reports found here](https://github.com/narbehmalekian/cs151project-oscar/wiki/Earl-Weekly-Reports)
 
-Alisha:
+Alisha: [Reports found here](https://github.com/narbehmalekian/cs151project-oscar/wiki/Alisha's-Weekly-Reports)
