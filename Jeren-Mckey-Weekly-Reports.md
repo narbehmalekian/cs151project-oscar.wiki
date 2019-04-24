@@ -19,3 +19,13 @@ Comments: Will be moving on to html/SVG implementations of icons very soon hopef
 Total hours this week: 12
 
 Total hours on project: 18
+
+Week 3
+======
+4/23/19 2pm - 5pm: Added buttons and some functionality for some of the file and edit features. Delete node and save both work fine. Going to work on property sheet next. 
+
+Comments: Still working on svg icons for the dynamic toolbar. 
+
+Total hours this week: 3
+
+Total hours on project: 21
