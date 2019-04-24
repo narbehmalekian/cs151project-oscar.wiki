@@ -10,3 +10,5 @@ Narbeh: [Reports found here](https://github.com/narbehmalekian/cs151project-osca
 Earl: [Reports found here](https://github.com/narbehmalekian/cs151project-oscar/wiki/Earl-Weekly-Reports)
 
 Alisha: [Reports found here](https://github.com/narbehmalekian/cs151project-oscar/wiki/Alisha's-Weekly-Reports)
+
+## Live Web-App Link: [Graph Editor](https://narbehmalekian.github.io/cs151project-oscar)
