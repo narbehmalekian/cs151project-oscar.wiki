@@ -22,10 +22,13 @@ Total hours on project: 18
 
 Week 3
 ======
-4/23/19 2pm - 5pm: Added buttons and some functionality for some of the file and edit features. Delete node and save both work fine. Going to work on property sheet next. 
+4/23/19 2pm - 5pm: Added buttons and some functionality for some of the file and edit features. Delete node and save both work fine. 
 
-Comments: Still working on svg icons for the dynamic toolbar. 
+4/24/19 8pm - 10:30pm: Got the toolbar class to dynamically draw the toolbar icons using methods from an example node class. Still working out with this method. Moving on to file saving and opening after this
 
-Total hours this week: 3
+Comments: SVG dynamic icons still have some bugs. Trying to figure out how to show the SVG element while
+still being able to click the button 
 
-Total hours on project: 21
+Total hours this week: 5.5
+
+Total hours on project: 23.5
