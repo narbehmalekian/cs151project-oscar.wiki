@@ -1,8 +1,9 @@
 # Welcome to the cs151project-oscar wiki!
 This is where team Oscar will keep tabs on who does what for the entirety of this project
-Jeren(Framework): is currently working on the file saving/opening and the dynamic icon creation for the toolbar
 
-Earl(Framework): is currently working on the property sheet and the general edge class for the simple graph editor
+**Jeren(Framework):** is currently working on the file saving/opening and the dynamic icon creation for the toolbar
+
+**Earl(Framework):** is currently working on the property sheet and the general edge class for the simple graph editor
 
 ## Weekly Project Reports: 
 
