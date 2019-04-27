@@ -1,6 +1,6 @@
 # Week 1
 ### Friday | 04/12/2019 | 20:00-00:00
- - Assigned tasks to team members
+ - assigned tasks to team members
 
 ### Saturday | 04/13/2019 | 20:00-00:00
  - analyzed violet code and organized files
