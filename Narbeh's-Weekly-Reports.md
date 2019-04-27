@@ -16,7 +16,7 @@ _week total: 6 hours | project total: 6 hours_
 ### Sunday | 04/21/2019 | 12:30-15:30
  - finished ObjectReferenceEdge
 
-_week total: 6 hours | project total: 12 hours
+_week total: 6 hours | project total: 12 hours_
 
 ***
 
@@ -24,8 +24,10 @@ _week total: 6 hours | project total: 12 hours
 ### Friday | 04/26/2019 | 22:00-00:00
  - fixed bugs in ObjectNode and ObjectReferenceEdge
 
-_week total: 2 hours | project total: 14 hours
+_week total: 2 hours | project total: 14 hours_
 
 ***
 
 # Week 4:
+
+_week total: 0 hours | project total: 14 hours_
