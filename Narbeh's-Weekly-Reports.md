@@ -4,6 +4,7 @@
 
 ### Saturday | 04/13/2019 | 20:00-00:00
  - analyzed violet code and organized files
+
 total 6 hours
 
 ***
@@ -14,6 +15,7 @@ total 6 hours
 
 ### Sunday | 04/21/2019 | 12:30-15:30
  - finished ObjectReferenceEdge
+
 total 6 hours
 
 ***
@@ -21,6 +23,7 @@ total 6 hours
 # Week 3:
 ### Friday | 04/26/2019 | 22:00-00:00
  - fixed bugs in ObjectNode and ObjectReferenceEdge
+
 total 2 hours
 
 ***
