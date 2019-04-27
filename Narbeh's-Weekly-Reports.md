@@ -1,8 +1,10 @@
-# Week 1: total 4 hours
+# Week 1
+total 4 hours
 ### Friday | 04/12/2019 | 20:00-23:59
  - Assigned tasks to team members
 
 ### Saturday | 04/13/2019 | 20:00-00:00
+ - analyzed violet code and organized files
 
 # Week 2:
 ### Saturday | 04/20/2019 | 16:00-19:00
