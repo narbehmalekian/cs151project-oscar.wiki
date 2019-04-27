@@ -1,12 +1,13 @@
 # Week 1
-total 4 hours
-### Friday | 04/12/2019 | 20:00-23:59
+total 6 hours
+### Friday | 04/12/2019 | 20:00-00:00
  - Assigned tasks to team members
 
 ### Saturday | 04/13/2019 | 20:00-00:00
  - analyzed violet code and organized files
 
 # Week 2:
+total 6 hours
 ### Saturday | 04/20/2019 | 16:00-19:00
  - edited ObjectNode
 
@@ -14,6 +15,7 @@ total 4 hours
  - finished ObjectReferenceEdge
 
 # Week 3:
+total 2 hours
 ### Friday | 04/26/2019 | 22:00-00:00
  - fixed bugs in ObjectNode and ObjectReferenceEdge
 
