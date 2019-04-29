@@ -16,7 +16,7 @@ Total hours on project:14
 
 # Week 3: 
 4/27/19, 3-6pm: Finished creating FieldNode for an ObjectDiagram. Fixed some syntax issues in ObjectReferenceEdge and ObjectNode.
-4/28/19, 9-12pm: Finished creating ImplicitParameterNode file. Fixed syntax issues in FieldNode.
+4/28/19, 9-12pm: Finished creating ImplicitParameterNode file. Fixed syntax issues in FieldNode. Trying to figure out how to add a button in toolbar for object nodes.
 
 Comments: 
 Total hours this week: 6
