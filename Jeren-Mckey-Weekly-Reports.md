@@ -32,3 +32,13 @@ still being able to click the button
 Total hours this week: 5.5
 
 Total hours on project: 23.5
+
+Week 4
+======
+4/30/19 8am - 10am: Added functionality to the graph types button on the html page. Now the user can switch between the simple editor and object diagram graphs that the other team provided functionality for. Will be working on dynamically generating the graph types in html however
+
+Comments: Still need to add child node functionality back into the graph class. Will be finishing that up soon
+
+Total hours this week: 2
+
+Total hours on project: 25.5
