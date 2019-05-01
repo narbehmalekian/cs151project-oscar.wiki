@@ -35,10 +35,10 @@ Total hours on project: 23.5
 
 Week 4
 ======
-4/30/19 8am - 10am: Added functionality to the graph types button on the html page. Now the user can switch between the simple editor and object diagram graphs that the other team provided functionality for. Will be working on dynamically generating the graph types in html however
+4/30/19 8am - 6pm: Added functionality to the graph types button on the html page; Now the user can switch between the simple editor and object diagram graphs that the other team provided functionality for. Html for the graph type buttons are now dynamically generated so more types could be easily added in the future. Child node functionality added back into the graph class. Fixed SVG toolbar issue by replacing toolbar buttons with toolbar div's that have event listeners. 
 
-Comments: Still need to add child node functionality back into the graph class. Will be finishing that up soon
+Comments: Still waiting for the edge and property sheet classes to be finished so they can be incorporated and tested.
 
-Total hours this week: 2
+Total hours this week: 10
 
-Total hours on project: 25.5
+Total hours on project: 33.5
