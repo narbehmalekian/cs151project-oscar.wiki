@@ -30,6 +30,12 @@ _week total: 2 hours | project total: 13 hours_
 
 # Week 4:
 ### Monday | 04/29/2019 | 19:00-23:00
+ - finished ObjectReferenceEdges
+
 ### Wednesday | 05/1/2019 | 12:00-16:00
+ -  fixed bugs in ObjectNode
+
 ### Thursday | 05/2/2019 | 12:00-16:00
+ - fixed Edges connecting
+
 _week total: 12 hours | project total: 25 hours_
