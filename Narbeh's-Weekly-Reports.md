@@ -37,5 +37,7 @@ _week total: 2 hours | project total: 13 hours_
 
 ### Thursday | 05/2/2019 | 12:00-16:00
  - fixed Edges connecting
+ - fixed bugs in Graph
+ - fixed bugs in GraphFrame
 
 _week total: 12 hours | project total: 25 hours_
