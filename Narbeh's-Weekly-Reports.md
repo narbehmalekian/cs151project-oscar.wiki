@@ -29,5 +29,7 @@ _week total: 2 hours | project total: 13 hours_
 ***
 
 # Week 4:
-
-_week total: 0 hours | project total: 13 hours_
+### Monday | 04/29/2019 | 19:00-23:00
+### Wednesday | 05/1/2019 | 12:00-16:00
+### Thursday | 05/2/2019 | 12:00-16:00
+_week total: 12 hours | project total: 25 hours_
