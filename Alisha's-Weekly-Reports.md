@@ -21,3 +21,11 @@ Total hours on project:14
 Comments: 
 Total hours this week: 6
 Total hours on project: 20
+
+# Week 4: 
+5/1/19, 1-4pm: 
+5/2/19, 12-3pm: 
+
+Comments: 
+Total hours this week: 7 
+Total hours on project: 27 
