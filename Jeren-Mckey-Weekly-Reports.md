@@ -37,8 +37,10 @@ Week 4
 ======
 4/30/19 8am - 6pm: Added functionality to the graph types button on the html page; Now the user can switch between the simple editor and object diagram graphs that the other team provided functionality for. Html for the graph type buttons are now dynamically generated so more types could be easily added in the future. Child node functionality added back into the graph class. Fixed SVG toolbar issue by replacing toolbar buttons with toolbar div's that have event listeners. 
 
-Comments: Still waiting for the edge and property sheet classes to be finished so they can be incorporated and tested. A majority of the time on tuesday (4/30) was spent trying to get the SVG bug fixed. 
+5/2/19 4pm - 7pm, 10pm - 1am: Added multiple nodes and added multiple edge styles. Fixed the connection points and the contains function so that the grabber could determine if a mouse click was over an edge.
 
-Total hours this week: 10
+Comments: Still waiting for the property sheet classes to be finished so that the object diagram class can be fully tested. A majority of the time on tuesday (4/30) was spent trying to get the SVG bug fixed. 
 
-Total hours on project: 33.5
+Total hours this week: 16
+
+Total hours on project: 39.5
