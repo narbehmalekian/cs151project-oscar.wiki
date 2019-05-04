@@ -39,8 +39,10 @@ Week 4
 
 5/2/19 4pm - 7pm, 10pm - 1am: Added multiple nodes and added multiple edge styles. Fixed the connection points and the contains function so that the grabber could determine if a mouse click was over an edge.
 
+5/3/19 8am - 11pm: Added jsdoc comments to all of the methods and functions that I created for the project. I forgot to do this while making them so it had to be done retroactively.
+
 Comments: Still waiting for the property sheet classes to be finished so that the object diagram class can be fully tested. A majority of the time on tuesday (4/30) was spent trying to get the SVG bug fixed. 
 
-Total hours this week: 16
+Total hours this week: 19
 
-Total hours on project: 39.5
+Total hours on project: 42.5
