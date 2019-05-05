@@ -1,13 +1,13 @@
 # Week 1:
 4/12/19, 10pm-12am: Spoke to team members about splitting up the work. Created the GitHub repository and the wiki. 
-4/13/19, 9pm-12am: Exported the violet jar file and understood what each file consisted of. Started working on SequenceDiagramGraph.
+4/13/19, 9pm-12am: Exported the violet jar file and understood what each file consisted of. 
 
 Comments: 
 Total hours this week: 5
 Total hours on project: 5
 
 # Week 2:
-4/20/19, 3pm-7pm: Finished the SequenceDiagramGraph. Learned how to use SVG and implement in our project. 
+4/20/19, 3pm-7pm: Learned how to use SVG and implement in our project. Also learned how to use HTML for the project.
 4/21/19, 12pm-5pm: Worked on ObjectNode class and finished most of it. Contributed to ObjectReferenceEdge class too. Worked with the node classes made by framework team. 
 
 Comments: 
