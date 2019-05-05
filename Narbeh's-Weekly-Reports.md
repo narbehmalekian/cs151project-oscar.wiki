@@ -5,7 +5,7 @@
 ### Saturday | 04/13/2019 | 20:00-23:00 | 3 hours
  - analyzed violet code and organized files
 
-_week total: 6 hours | project total: 6 hours_
+_week total: 6 hours - project total: 6 hours_
 
 ***
 
@@ -16,7 +16,7 @@ _week total: 6 hours | project total: 6 hours_
 ### Sunday | 04/21/2019 | 12:30-15:30 | 3 hours
  - finished ObjectReferenceEdge
 
-_week total: 6 hours | project total: 12 hours_
+_week total: 6 hours - project total: 12 hours_
 
 ***
 
