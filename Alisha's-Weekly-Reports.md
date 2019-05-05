@@ -23,9 +23,11 @@ Total hours this week: 6
 Total hours on project: 20
 
 # Week 4: 
-5/1/19, 1-4pm: 
-5/2/19, 12-3pm: 
+5/1/19, 1-4pm: Figured out how to add a button in toolbar for object nodes. There were bugs in ObjectNode that needed to be fixed. There were also bugs in Graph that needed to be fixed in order for ObjectNode to function properly.
+5/2/19, 12-3pm: Helped figure out how to connect the edges. HTML was only able to draw the rectangles and not the lines for the edges. 
+5/4/19, 12-2pm: Added jsdoc to everything
+5/5/19, 12-2pm: Added jsdoc to everything
 
 Comments: 
-Total hours this week: 7 
-Total hours on project: 27 
+Total hours this week: 10
+Total hours on project: 30
