@@ -24,7 +24,7 @@ _week total: 6 hours - project total: 12 hours_
 ### Friday | 04/26/2019 | 22:00-00:00 | 2 hours
  - fixed bugs in ObjectNode and ObjectReferenceEdge
 
-_week total: 2 hours | project total: 14 hours_
+_week total: 2 hours - project total: 14 hours_
 
 ***
 
@@ -49,4 +49,4 @@ _week total: 2 hours | project total: 14 hours_
  - ObjectNodes store and display a list of methods
  - ObjectNodes automatically resize to fit name and methods
 
-_week total: 18 hours | project total: 32 hours_
+_week total: 18 hours - project total: 32 hours_
